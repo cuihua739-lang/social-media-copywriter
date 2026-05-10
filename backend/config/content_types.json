@@ -1,0 +1,90 @@
+[
+  {
+    "id": "recommendation",
+    "name": "种草推荐",
+    "description": "推荐好物/好服务，引导消费决策",
+    "icon": "heart",
+    "opening_strategy": "用个人体验引入，制造好奇心或痛点共鸣",
+    "body_structure": "产品亮点 → 使用体验 → 对比优势 → 适合人群",
+    "closing_strategy": "购买建议 + 互动引导（你用过吗/你会买吗）",
+    "key_elements": ["真实体验感", "具体细节描述", "优缺点真实呈现", "购买/使用场景"],
+    "common_pitfalls": "避免过于广告化、避免夸大效果、要体现真实使用感受"
+  },
+  {
+    "id": "knowledge",
+    "name": "干货分享",
+    "description": "分享专业知识、技能、经验",
+    "icon": "book",
+    "opening_strategy": "点出读者痛点或认知盲区，预告干货价值",
+    "body_structure": "为什么重要 → 核心知识点 → 实操方法 → 常见误区",
+    "closing_strategy": "总结要点 + 延伸学习建议 + 收藏/转发引导",
+    "key_elements": ["逻辑清晰", "可操作性", "信息密度", "案例佐证"],
+    "common_pitfalls": "避免过于理论化、要给出可落地的具体方法、不要堆砌术语"
+  },
+  {
+    "id": "storytelling",
+    "name": "故事叙述",
+    "description": "通过故事传递情感、观点或品牌理念",
+    "icon": "star",
+    "opening_strategy": "用悬念、冲突或画面感强的场景开场",
+    "body_structure": "背景铺垫 → 冲突/转折 → 高潮/领悟 → 感悟升华",
+    "closing_strategy": "情感共鸣 + 观点提炼 + 互动引导",
+    "key_elements": ["画面感", "情感张力", "细节描写", "共鸣点"],
+    "common_pitfalls": "避免流水账、要有冲突和转折、结尾要有「金句」"
+  },
+  {
+    "id": "commentary",
+    "name": "热点评论",
+    "description": "对时事热点的个人观点和深度分析",
+    "icon": "fire",
+    "opening_strategy": "直接点出热点事件+你的核心观点",
+    "body_structure": "事件概述 → 多角度分析 → 个人立场 → 深层思考",
+    "closing_strategy": "观点总结 + 引发讨论的开放性问题",
+    "key_elements": ["时效性", "独到见解", "理性深度", "价值观表达"],
+    "common_pitfalls": "避免人身攻击、不要情绪化输出、观点要有依据"
+  },
+  {
+    "id": "promotion",
+    "name": "活动推广",
+    "description": "宣传产品、活动或品牌信息",
+    "icon": "megaphone",
+    "opening_strategy": "直接点出福利/优惠力度或活动的独特价值",
+    "body_structure": "活动亮点 → 参与方式 → 限时/限量紧迫感 → 用户证言",
+    "closing_strategy": "强力 CTA（立即参与/点击领取）+ 时效性提醒",
+    "key_elements": ["利益点清晰", "紧迫感", "参与门槛低", "信任背书"],
+    "common_pitfalls": "避免硬广感过强、要提供真实价值、优惠信息要突出"
+  },
+  {
+    "id": "vlog",
+    "name": "日常Vlog",
+    "description": "记录日常生活，展示生活方式和个人魅力",
+    "icon": "camera",
+    "opening_strategy": "用一个有趣的瞬间或金句开场，制造观看期待",
+    "body_structure": "时间线展开 → 多个生活片段 → 穿插感受和小感悟",
+    "closing_strategy": "今日小总结 + 明天预告 + 互动引导",
+    "key_elements": ["真实感", "生活美学", "情绪流动", "碎片化叙事"],
+    "common_pitfalls": "避免流水账式记录、要有情绪起伏、要有记忆点"
+  },
+  {
+    "id": "comparison",
+    "name": "测评对比",
+    "description": "横向对比多个产品或方案，帮助用户做出选择",
+    "icon": "scale",
+    "opening_strategy": "明确测评对象和测评维度，建立客观可信的形象",
+    "body_structure": "测评标准说明 → 逐个/逐项对比 → 数据表格 → 优缺点总结",
+    "closing_strategy": "选购建议 + 不同需求的推荐方案 + 总结一句话",
+    "key_elements": ["公平客观", "数据支撑", "维度全面", "结论明确"],
+    "common_pitfalls": "避免偏袒某一方、要有具体的对比维度、结论要明确有用"
+  },
+  {
+    "id": "tutorial",
+    "name": "教程攻略",
+    "description": "手把手教学，帮助读者完成一个具体任务",
+    "icon": "wrench",
+    "opening_strategy": "明确教程目标和学习后能达成的效果",
+    "body_structure": "准备工作 → 分步教学 → 每一步配详细说明 → 常见问题",
+    "closing_strategy": "完成效果展示 + 拓展玩法 + 交作业邀请",
+    "key_elements": ["步骤清晰", "图文并茂的想象引导", "避坑提示", "可复现"],
+    "common_pitfalls": "避免跳步、关键步骤要详细、要有避坑指南"
+  }
+]

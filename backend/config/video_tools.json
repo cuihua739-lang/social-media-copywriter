@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sora",
+    "name": "Sora",
+    "icon": "🎬",
+    "color": "#00D4AA",
+    "prompt_style": "详细英文叙事描述，像写一段电影场景描写。注重光影、材质、运动轨迹的精确描述。不需要标签和关键词堆砌。",
+    "prompt_language": "英文为主",
+    "format_guide": "A detailed cinematic description of the scene, focusing on lighting, camera movement, subject action, and atmosphere. Natural language prose style.",
+    "special_notes": "Sora 对物理世界的光影、材质、运动理解深刻。描述越具体越好——物体的纹理、光源的方向、运动的节奏。避免抽象概念。"
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "icon": "🎥",
+    "color": "#6C5CE7",
+    "prompt_style": "关键词堆叠式，用逗号分隔。注重风格标签和视觉元素。短而精准。",
+    "prompt_language": "英文关键词",
+    "format_guide": "Keyword-heavy comma-separated style: subject, action, style tags, lighting, camera angle, mood, quality tags. Example: 'cinematic close-up of white cat, rainy window, natural lighting, shallow depth of field, melancholic mood, 4k, photorealistic'",
+    "special_notes": "Runway 对风格标签敏感，多使用 cinematic、photorealistic、8k 等质量标签。关键词顺序从前到后权重递减。"
+  },
+  {
+    "id": "kling",
+    "name": "可灵 Kling",
+    "icon": "🎞️",
+    "color": "#FF6B35",
+    "prompt_style": "中文叙事描述+画面细节。中文表达能力极强，注重画面感和故事性。",
+    "prompt_language": "中文为主",
+    "format_guide": "用中文详细描述画面内容、人物动作、场景氛围。注重连贯的画面叙事。示例：'一只白色的猫咪安静地坐在窗台上，窗外下着细雨。镜头慢慢推近，猫咪的瞳孔微微收缩，倒映着窗外的雨滴。'",
+    "special_notes": "可灵对中文理解非常好。描述要有画面感和故事性。注重动作的连贯性和场景的氛围营造。可以加入运镜描述。"
+  },
+  {
+    "id": "jimeng",
+    "name": "即梦 Jimeng",
+    "icon": "✨",
+    "color": "#FF1493",
+    "prompt_style": "中英混合+色彩强调。注重画面风格标签和色彩描述。",
+    "prompt_language": "中英混合",
+    "format_guide": "中文画面描述 + 英文风格关键词。注重色彩、光线、质感的描述。示例：'柔和的午后阳光透过白色纱帘洒进房间，一只白猫慵懒地躺在木地板上 — soft lighting, warm tones, cozy atmosphere, 4k quality'",
+    "special_notes": "即梦对色彩和风格标签响应好。在中文描述后添加英文风格关键词可以提升生成质量。注重色彩氛围的营造。"
+  },
+  {
+    "id": "pika",
+    "name": "Pika",
+    "icon": "🎯",
+    "color": "#FFD700",
+    "prompt_style": "简短有力，核心画面+关键动作。一句到位不啰嗦。",
+    "prompt_language": "英文短句",
+    "format_guide": "Short punchy sentence describing the core visual + key action. Keep it under 2-3 sentences. Example: 'White cat gazing out rainy window. Slow zoom into reflective eyes. Soft melancholic lighting.'",
+    "special_notes": "Pika 偏好简短精准的描述。长 prompt 反而效果不好。一句话说清楚核心画面+动作即可。"
+  },
+  {
+    "id": "vidu",
+    "name": "VIDU",
+    "icon": "📽️",
+    "color": "#4169E1",
+    "prompt_style": "电影摄影风格，注重构图、光影和镜头语言。",
+    "prompt_language": "英文为主",
+    "format_guide": "Cinematography-focused description. Emphasize composition, lighting ratio, lens choice, color grading. Example: 'Medium shot, 85mm lens, white cat in profile against rain-streaked window. Key light from window creates rim light on fur. Teal and orange color grade. Shallow depth of field, f/2.8.'",
+    "special_notes": "VIDU 对电影摄影参数敏感。可以描述镜头焦段、光圈、色彩分级等专业参数。构图和光影的描述越专业越好。"
+  }
+]

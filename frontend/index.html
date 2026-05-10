@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="自媒体文案生成工具 - 一键生成多平台适配的中文自媒体文案">
+  <title>自媒体文案生成工具</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-brand">
+      <div class="header-logo">文</div>
+      <div>
+        <span class="header-title">自媒体文案生成工具</span>
+        <span class="header-subtitle">一键生成多平台适配文案</span>
+      </div>
+    </div>
+    <div class="header-status">
+      <span id="status-dot" class="status-dot"></span>
+      <span id="status-text">检测中...</span>
+    </div>
+  </header>
+
+  <!-- Tab Bar -->
+  <nav class="tab-bar" id="tab-bar"></nav>
+
+  <!-- Tab: Text Generation -->
+  <div class="tab-panel visible" data-tab="text">
+    <main class="main-layout">
+      <section class="input-panel" id="input-panel">
+        <!-- Persona Selector -->
+        <div id="text-persona-selector"></div>
+
+        <div>
+          <div class="section-label">创作主题</div>
+          <div id="topic-input-container"></div>
+        </div>
+
+        <div>
+          <div class="section-label">选择平台</div>
+          <div class="platform-grid" id="platform-selector-container"></div>
+        </div>
+
+        <div>
+          <div class="section-label">内容类型</div>
+          <div class="type-chips" id="type-selector-container"></div>
+        </div>
+
+        <div>
+          <div class="section-label">文案风格</div>
+          <div class="style-tags" id="style-selector-container"></div>
+        </div>
+
+        <div id="advanced-controls-container"></div>
+        <div id="generate-btn-container"></div>
+      </section>
+
+      <section class="result-panel" id="result-panel">
+        <div id="result-panel-container"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Tab: Video Generation -->
+  <div class="tab-panel" data-tab="video">
+    <main class="main-layout">
+      <section class="input-panel" id="video-input-panel-section">
+        <div id="video-persona-selector"></div>
+        <div id="video-input-panel-container"></div>
+      </section>
+
+      <section class="result-panel" id="video-result-panel">
+        <div id="video-result-panel-container"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Tab: Persona Management -->
+  <div class="tab-panel" data-tab="persona">
+    <div id="persona-panel-container"></div>
+  </div>
+
+  <!-- Modal Overlay for Persona Form -->
+  <div id="modal-overlay" class="modal-overlay"></div>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    由 <strong>Claude</strong> 驱动 · 为中文内容创作者打造
+  </footer>
+
+  <!-- App Entry -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

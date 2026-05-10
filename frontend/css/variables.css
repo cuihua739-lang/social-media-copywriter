@@ -1,0 +1,87 @@
+:root {
+  /* Primary palette */
+  --color-primary: #FF6B6B;
+  --color-primary-light: #FF8E8E;
+  --color-primary-dark: #E55A5A;
+  --color-accent: #FFD93D;
+  --color-accent-light: #FFE680;
+
+  /* Neutrals */
+  --color-bg: #F0F2F5;
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #FAFAFA;
+  --color-text: #1A1A2E;
+  --color-text-secondary: #6B7280;
+  --color-text-muted: #9CA3AF;
+  --color-border: #E5E7EB;
+  --color-border-light: #F3F4F6;
+
+  /* Semantic */
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  --color-info: #3B82F6;
+
+  /* Platform accents */
+  --color-wechat: #07C160;
+  --color-xiaohongshu: #FF2442;
+  --color-douyin: #000000;
+  --color-weibo: #FF8200;
+  --color-bilibili: #FB7299;
+  --color-zhihu: #0066FF;
+  --color-toutiao: #E15554;
+
+  /* Video tool accents */
+  --color-sora: #00D4AA;
+  --color-runway: #6C5CE7;
+  --color-kling: #FF6B35;
+  --color-jimeng: #FF1493;
+  --color-pika: #FFD700;
+  --color-vidu: #4169E1;
+
+  /* Spacing scale (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Border radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 12px 36px rgba(0, 0, 0, 0.12);
+
+  /* Typography */
+  --font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+  --font-size-xs: 11px;
+  --font-size-sm: 13px;
+  --font-size-base: 15px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 28px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 350ms ease;
+
+  /* Layout */
+  --header-height: 72px;
+  --max-width: 1400px;
+  --input-panel-width: 40%;
+  --result-panel-width: 60%;
+}

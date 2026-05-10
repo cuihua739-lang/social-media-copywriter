@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cinematic",
+    "name": "电影级",
+    "icon": "🎬",
+    "color": "#D4AF37",
+    "visual_vocabulary_cn": "电影级调色、宽银幕构图、浅景深、电影灯光（三点式布光）、颗粒感胶片质感",
+    "visual_vocabulary_en": "cinematic lighting, anamorphic aspect ratio, shallow depth of field, film grain, color grading, three-point lighting, 24fps motion blur",
+    "tone_palette": "暖金色调或冷蓝调，取决于情绪",
+    "camera_style": "如电影摄影机的运动感，稳定平滑的轨道运动"
+  },
+  {
+    "id": "anime",
+    "name": "动漫风",
+    "icon": "🎨",
+    "color": "#FF69B4",
+    "visual_vocabulary_cn": "日式动画风格、清晰的轮廓线、扁平化的色彩块面、夸张的表情和动作、樱花/校园等动漫元素",
+    "visual_vocabulary_en": "anime style, cel-shaded, clean outlines, vibrant flat colors, Studio Ghibli inspired, dynamic poses, hand-drawn animation feel",
+    "tone_palette": "明亮饱和的色彩，天空呈现标志性的动画蓝",
+    "camera_style": "动画式的动态镜头，快速变焦和夸张的角度"
+  },
+  {
+    "id": "realistic",
+    "name": "写实风格",
+    "icon": "📷",
+    "color": "#2ECC71",
+    "visual_vocabulary_cn": "照片级真实感、自然光线、真实材质纹理、生活化的场景和人物、纪录片质感",
+    "visual_vocabulary_en": "photorealistic, natural lighting, realistic textures, documentary style, candid movement, 8k detail, true-to-life colors",
+    "tone_palette": "真实世界的自然色彩，不做过多调色",
+    "camera_style": "手持摄影或纪录片式的镜头语言"
+  },
+  {
+    "id": "cyberpunk",
+    "name": "赛博朋克",
+    "icon": "🤖",
+    "color": "#00FFFF",
+    "visual_vocabulary_cn": "霓虹灯、全息投影、雨夜的未来城市、机械义体、蓝紫+洋红色调、湿漉漉的反光街道",
+    "visual_vocabulary_en": "neon lights, holographic projections, rain-slicked streets, cybernetic elements, blue and magenta color grading, volumetric fog, Blade Runner aesthetic",
+    "tone_palette": "深蓝+洋红+青色的霓虹色调",
+    "camera_style": "低角度仰拍高楼，慢动作雨滴，霓虹灯反射"
+  },
+  {
+    "id": "chinese_ink",
+    "name": "水墨中国风",
+    "icon": "🖌️",
+    "color": "#2C3E50",
+    "visual_vocabulary_cn": "水墨画的留白意境、墨色浓淡变化、山水云雾、毛笔笔触感、宣纸纹理、禅意构图",
+    "visual_vocabulary_en": "ink wash painting style, sumi-e aesthetic, misty mountains, negative space composition, flowing brush strokes, rice paper texture, zen atmosphere",
+    "tone_palette": "黑白灰为主，可点缀朱红印章色",
+    "camera_style": "如画卷般徐徐展开，缓慢平稳的横向移动"
+  },
+  {
+    "id": "minimalist",
+    "name": "极简主义",
+    "icon": "⚪",
+    "color": "#BDC3C7",
+    "visual_vocabulary_cn": "大面积留白、几何构成、单一色调、干净利落的线条、极少元素营造极强氛围",
+    "visual_vocabulary_en": "minimalist composition, negative space, monochromatic palette, clean geometric lines, Scandinavian aesthetic, less is more approach",
+    "tone_palette": "白色+米色+浅灰为主的低饱和色调",
+    "camera_style": "静态对称构图，缓慢或静止的镜头"
+  },
+  {
+    "id": "vintage",
+    "name": "复古胶片",
+    "icon": "📸",
+    "color": "#D2691E",
+    "visual_vocabulary_cn": "胶片颗粒感、褪色暖色调、漏光效果、8mm/16mm胶片质感、怀旧氛围、柔焦",
+    "visual_vocabulary_en": "film grain, light leaks, warm faded tones, Super 8mm aesthetic, soft focus, vignette, nostalgic atmosphere, 1970s color palette",
+    "tone_palette": "暖黄+褪色橙+柔和的奶油色调",
+    "camera_style": "手持摄影的轻微晃动，老式变焦的顿挫感"
+  },
+  {
+    "id": "fantasy",
+    "name": "奇幻风格",
+    "icon": "🔮",
+    "color": "#9B59B6",
+    "visual_vocabulary_cn": "魔法光效、漂浮粒子、异世界场景、发光植物和生物、史诗级宏大场景、童话色彩",
+    "visual_vocabulary_en": "magical glowing particles, ethereal lighting, floating elements, enchanted forest, epic scale, fairy tale aesthetic, bioluminescent, otherworldly atmosphere",
+    "tone_palette": "紫+蓝+金+绿的多彩梦幻色调",
+    "camera_style": "大范围航拍展示宏大场景，或微距展示魔法细节"
+  }
+]
